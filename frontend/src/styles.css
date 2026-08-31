@@ -1,0 +1,154 @@
+:root {
+  color-scheme: light;
+  --bg: #f5f6fa;
+  --card-bg: #ffffff;
+  --border: #e1e4ea;
+  --text: #1c1f26;
+  --muted: #6b7280;
+  --accent: #2b6cb0;
+  --accent-dark: #1a4971;
+  --success: #1a7f37;
+  --error: #b42318;
+  --warn: #b7791f;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app-shell {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+.app-header {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+.app-header h1 { margin: 0 0 0.25rem; font-size: 1.9rem; }
+.tagline { color: var(--muted); margin: 0; }
+.logout-button { position: absolute; top: 0; right: 0; }
+
+.app-main { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+}
+.card h2 { margin-top: 0; }
+
+.auth-card { max-width: 420px; margin: 2rem auto; }
+
+form { display: flex; flex-direction: column; gap: 0.75rem; }
+label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.9rem; color: var(--muted); }
+input, textarea {
+  font: inherit;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  background: var(--accent);
+  color: white;
+}
+button:hover { background: var(--accent-dark); }
+button:disabled { opacity: 0.6; cursor: default; }
+
+.link-button {
+  background: none;
+  color: var(--accent);
+  padding: 0.25rem 0;
+  text-decoration: underline;
+}
+.link-button:hover { background: none; color: var(--accent-dark); }
+
+.muted { color: var(--muted); font-size: 0.92rem; }
+.error-text { color: var(--error); font-size: 0.9rem; }
+
+.status-pill {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.status-completed { background: #e6f4ea; color: var(--success); }
+.status-failed { background: #fdecea; color: var(--error); }
+.status-running { background: #fef6e6; color: var(--warn); }
+
+.request-text { font-style: italic; }
+
+.day-block { margin-top: 1rem; }
+.day-block h4 { margin-bottom: 0.4rem; }
+.day-block ul { margin: 0; padding-left: 1.2rem; }
+.day-block li { margin-bottom: 0.3rem; }
+
+.verified-badge, .unverified-badge {
+  font-size: 0.72rem;
+  padding: 0.05rem 0.4rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.verified-badge { background: #e6f4ea; color: var(--success); }
+.unverified-badge { background: #f2f2f2; color: var(--muted); }
+
+.meta-line { font-size: 0.85rem; }
+
+.trip-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.4rem; }
+.trip-list-item {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--bg);
+  color: var(--text);
+  text-align: left;
+  border: 1px solid var(--border);
+}
+.trip-list-item:hover { background: #ebedf2; }
+.trip-list-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.trace-list { list-style: none; padding: 0; margin: 0.75rem 0 0; display: flex; flex-direction: column; gap: 0.4rem; }
+.trace-step { border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+.trace-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 0;
+}
+.trace-header:hover { background: #ebedf2; }
+.trace-step-number { font-weight: 700; color: var(--muted); }
+.trace-label { flex: 1; text-align: left; }
+.trace-status { font-size: 0.75rem; text-transform: uppercase; font-weight: 700; }
+.trace-status-success { color: var(--success); }
+.trace-status-error { color: var(--error); }
+.trace-body { padding: 0.75rem 1rem; background: var(--card-bg); border-top: 1px solid var(--border); }
+.trace-subheading { font-size: 0.75rem; text-transform: uppercase; color: var(--muted); margin: 0.4rem 0 0.15rem; }
+.trace-body pre {
+  background: #f4f5f7;
+  padding: 0.6rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 0.8rem;
+  margin: 0;
+}
+.trace-timestamp { margin-top: 0.5rem; font-size: 0.75rem; color: var(--muted); }

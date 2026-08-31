@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Build output
+frontend/dist/
+backend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+backend/server.log
+backend/server.err.log
+
+# Editor/OS
+.DS_Store
+.vscode/
+.idea/
+
+# Test artifacts
+coverage/

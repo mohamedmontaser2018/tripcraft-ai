@@ -1,0 +1,28 @@
+{
+  "name": "tripcraft-ai-backend",
+  "version": "1.0.0",
+  "description": "TripCraft AI backend - auditable multi-step AI trip-planning agent",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "migrate": "node src/db/migrate.js",
+    "test": "jest --runInBand --testPathIgnorePatterns=e2e",
+    "test:e2e": "jest --runInBand src/tests/e2e",
+    "test:all": "jest --runInBand"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "openai": "^4.56.0",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
